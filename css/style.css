@@ -1,0 +1,83 @@
+body {
+  font-family: sans-serif;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.form-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+input[type="text"], input[type="date"] {
+  padding: 9px 12px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #888;
+}
+
+input[type="text"] { flex: 2; min-width: 140px; }
+input[type="date"] { flex: 1; min-width: 120px; }
+
+button {
+  padding: 9px 18px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover { background: #333; }
+
+ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1.5px solid #eee;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+li:hover { background: #fafafa; }
+li.done span { text-decoration: line-through; color: #bbb; }
+
+.btn-remove {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #ccc;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.btn-remove:hover { color: #e53935; }
